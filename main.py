@@ -103,7 +103,7 @@ if idioma:
         st.markdown("""
         <p style='text-align: justify;'>
         <br>
-        My name is Leandro, I am 28 years old, and I hold a degree in Science and Technology (2016–2018) and a degree in Petroleum Engineering (2019–2022) from UNIFESP. I have a strong quantitative background that supports my work with data, from data collection and processing to the generation of strategic insights. Throughout more than five years of professional experience, I have built a career focused on data analysis, market intelligence, and decision support, working across different organizational contexts and addressing complex, multifaceted problems.
+        My name is Leandro, I am 29 years old, and I hold a degree in Science and Technology (2016–2018) and a degree in Petroleum Engineering (2019–2022) from UNIFESP. I have a strong quantitative background that supports my work with data, from data collection and processing to the generation of strategic insights. Throughout more than five years of professional experience, I have built a career focused on data analysis, market intelligence, and decision support, working across different organizational contexts and addressing complex, multifaceted problems.
 
         <br>
         <p style='text-align: justify;'>
@@ -1025,7 +1025,7 @@ else:
         st.markdown("""
         <p style='text-align: justify;'>
         <br>
-        Me chamo Leandro, tenho 28 anos, sou formado em Ciência e Tecnologia (2016-2018) e Engenharia de Petróleo (2019-2022) pela UNIFESP, com uma base quantitativa sólida que sustenta minha atuação em dados, desde a coleta e tratamento até a geração de insights estratégicos. Ao longo de mais de cinco anos de experiência profissional, construí uma trajetória voltada à análise de dados, inteligência de mercado e suporte à tomada de decisão, atuando em diferentes contextos organizacionais e lidando com problemas complexos e multifatoriais.
+        Me chamo Leandro, tenho 29 anos, sou formado em Ciência e Tecnologia (2016-2018) e Engenharia de Petróleo (2019-2022) pela UNIFESP, com uma base quantitativa sólida que sustenta minha atuação em dados, desde a coleta e tratamento até a geração de insights estratégicos. Ao longo de mais de cinco anos de experiência profissional, construí uma trajetória voltada à análise de dados, inteligência de mercado e suporte à tomada de decisão, atuando em diferentes contextos organizacionais e lidando com problemas complexos e multifatoriais.
 
         <br>
         <p style='text-align: justify;'>
