@@ -1101,7 +1101,7 @@ else:
             <p style='text-align: justify;'>
 
             <p style='text-align: justify;'>
-            Atualmente, atuo como Analista de Inteligência de Mercado Pleno na Ânima Educação, dentro da área de Estratégia, com foco em análise de dados, inteligência de mercado e suporte à tomada de decisão. Minha atuação envolve a transformação de dados de diferentes fontes em informações e insights para apoiar estudos estratégicos, análises de portfólio, avaliação de performance, identificação de oportunidades e direcionamento do negócio.
+            Atualmente, atuo como Analista de Inteligência de Mercado Senior na Ânima Educação, dentro da área de Estratégia, com foco em análise de dados, inteligência de mercado e suporte à tomada de decisão. Minha atuação envolve a transformação de dados de diferentes fontes em informações e insights para apoiar estudos estratégicos, análises de portfólio, avaliação de performance, identificação de oportunidades e direcionamento do negócio.
 
             <p style='text-align: justify;'>
             Trabalho com análises de portfólio e estudos de mercado, realizando cruzamentos de bases, análises comparativas, avaliação de indicadores, tendências e cenários competitivos. Utilizo dados para investigar oportunidades, compreender comportamentos e apoiar discussões relacionadas à expansão, posicionamento de marcas e sustentabilidade do portfólio.
